@@ -1,4 +1,4 @@
-# JavaScript and CSS – AMA Questions
+# AMA Questions
 
 ## 1. What is the difference between `flat()` and `flatMap()`?
 
