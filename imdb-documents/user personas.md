@@ -27,7 +27,7 @@ Before watching a movie he usually checks its ratings and read reviews from othe
   - Wants to know why people like or dislike a particular movie.
   - Wants to interact with other movie enthusiast.
 
-
+---
 **Persona 2: Registered User**
 ---
 
